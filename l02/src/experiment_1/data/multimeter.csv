@@ -1,0 +1,21 @@
+sensor,distance_cm,voltage_v
+sharp,20, 1.39
+sharp,25, 1.315 
+sharp,30, 1.142
+sharp,35, 1.1 
+sharp,40, 1.08
+sharp,45, 1.106
+sharp,50, 1.13
+sharp,60, 1.22
+sharp,70, 1.27
+sharp,80, 1.412
+maxbotix,20, 0.065
+maxbotix,25, 0.0663
+maxbotix,30, 0.0877
+maxbotix,35, 0.1077
+maxbotix,40, 0.130
+maxbotix,45, 0.154
+maxbotix,50, 0.179
+maxbotix,60, 0.219
+maxbotix,70, 0.246
+maxbotix,80, 0.289
